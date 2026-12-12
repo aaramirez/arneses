@@ -1,0 +1,42 @@
+# Cómo construir un arnés
+
+> El software que rodea a un modelo y lo convierte en un agente gobernable: el bucle, las herramientas, el contexto, las reglas, los validadores, la aprobación humana, los registros y la auditoría, y los patrones de agentes.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/arneses/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/arneses/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/arneses/temario.md)
+
+## Parte 1 · El arnés y su bucle
+
+- [01. Modelo y arnés](https://aaramirez.github.io/arneses/01-modelo-y-arnes.md)
+- [02. El bucle del agente](https://aaramirez.github.io/arneses/02-el-bucle.md)
+
+## Parte 2 · El núcleo
+
+- [03. Herramientas y capacidades](https://aaramirez.github.io/arneses/03-herramientas.md)
+- [04. La puerta a los modelos](https://aaramirez.github.io/arneses/04-puerta-a-los-modelos.md)
+- [05. Contexto y compactación](https://aaramirez.github.io/arneses/05-contexto.md)
+- [06. Estado y eventos](https://aaramirez.github.io/arneses/06-estado-y-eventos.md)
+
+## Parte 3 · Gobernar al agente
+
+- [07. Reglas y políticas](https://aaramirez.github.io/arneses/07-reglas-y-politicas.md)
+- [08. Validadores](https://aaramirez.github.io/arneses/08-validadores.md)
+- [09. Humano en el bucle](https://aaramirez.github.io/arneses/09-humano-en-el-bucle.md)
+- [10. Credenciales y aislamiento](https://aaramirez.github.io/arneses/10-credenciales-y-aislamiento.md)
+- [11. Registros y auditoría](https://aaramirez.github.io/arneses/11-registros-y-auditoria.md)
+
+## Parte 4 · Patrones de agentes
+
+- [12. Planificador y ejecutor](https://aaramirez.github.io/arneses/12-planificador-y-ejecutor.md)
+- [13. Orquestador y subagentes](https://aaramirez.github.io/arneses/13-orquestador-y-subagentes.md)
+- [14. Memoria y habilidades](https://aaramirez.github.io/arneses/14-memoria-y-habilidades.md)
+
+## Parte 5 · Calidad y puesta en marcha
+
+- [15. Evaluar un arnés](https://aaramirez.github.io/arneses/15-evaluar-un-arnes.md)
+- [16. Integración](https://aaramirez.github.io/arneses/16-integracion.md)
